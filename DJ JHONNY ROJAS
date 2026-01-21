@@ -1,0 +1,117 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>DJ Name | Sitio Oficial 2026</title>
+    <!-- Bootstrap para diseño responsivo -->
+    <link href="https://cdn.jsdelivr.net" rel="stylesheet">
+    <!-- Iconos -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com">
+    <style>
+        body { background-color: #0b0b0b; color: #fff; font-family: 'Arial', sans-serif; }
+        .hero { background: linear-gradient(rgba(0,0,0,0.7), rgba(0,0,0,0.7)), url('https://images.unsplash.com'); 
+                height: 80vh; background-size: cover; display: flex; align-items: center; justify-content: center; text-align: center; }
+        .section { padding: 60px 0; }
+        .card-event { background: #1a1a1a; border: 1px solid #333; margin-bottom: 20px; transition: 0.3s; }
+        .card-event:hover { border-color: #ff0055; }
+        .btn-primary { background-color: #ff0055; border: none; }
+        .btn-primary:hover { background-color: #cc0044; }
+    </style>
+</head>
+<body>
+
+<!-- Navegación -->
+<nav class="navbar navbar-expand-lg navbar-dark bg-black sticky-top">
+    <div class="container">
+        <a class="navbar-brand fw-bold" href="#">DJ NAME</a>
+        <div class="collapse navbar-collapse" id="navbarNav">
+            <ul class="navbar-nav ms-auto">
+                <li class="nav-item"><a class="nav-link" href="#videos">Videos</a></li>
+                <li class="nav-item"><a class="nav-link" href="#eventos">Eventos</a></li>
+                <li class="nav-item"><a class="nav-link" href="#descargas">Descargas</a></li>
+                <li class="nav-item"><a class="nav-link" href="#tienda">Tienda</a></li>
+            </ul>
+        </div>
+    </div>
+</nav>
+
+<!-- Hero Section -->
+<header class="hero">
+    <div>
+        <h1 class="display-1 fw-bold">DJ NAME</h1>
+        <p class="lead">Techno & House Producer | Tour 2026</p>
+        <a href="#eventos" class="btn btn-primary btn-lg">Ver Próximas Fechas</a>
+    </div>
+</header>
+
+<!-- Sección de Videos (YouTube/Vimeo) -->
+<section id="videos" class="container section">
+    <h2 class="text-center mb-5">Últimos Sets</h2>
+    <div class="row">
+        <div class="col-md-6">
+            <div class="ratio ratio-16x9">
+                <iframe src="https://www.youtube.com" title="Video" allowfullscreen></iframe>
+            </div>
+        </div>
+        <div class="col-md-6 text-center d-flex align-items: center;">
+            <p class="p-4">Mira mis últimas presentaciones en vivo y sesiones de estudio.</p>
+        </div>
+    </div>
+</section>
+
+<!-- Sección de Eventos -->
+<section id="eventos" class="bg-dark section">
+    <div class="container">
+        <h2 class="text-center mb-5">Tour 2026</h2>
+        <div class="card card-event p-3 d-flex flex-row justify-content-between align-items-center">
+            <div><strong>25 MAR</strong> - Club Horizon, Madrid</div>
+            <a href="#" class="btn btn-outline-light">Tickets</a>
+        </div>
+        <div class="card card-event p-3 d-flex flex-row justify-content-between align-items-center">
+            <div><strong>12 ABR</strong> - Festival Sonora, México DF</div>
+            <a href="#" class="btn btn-outline-light">Tickets</a>
+        </div>
+    </div>
+</section>
+
+<!-- Descargas y Apoyo -->
+<section id="descargas" class="container section text-center">
+    <h2>Música & Extended Mixes</h2>
+    <p>Descarga mis últimos edits exclusivos.</p>
+    <div class="mt-4">
+        <a href="https://soundcloud.com" class="btn btn-dark m-2"><i class="fab fa-soundcloud"></i> SoundCloud</a>
+        <a href="#" class="btn btn-primary m-2"><i class="fas fa-download"></i> Pack de Edits (ZIP)</a>
+    </div>
+</section>
+
+<!-- Tienda / Apoyo -->
+<section id="tienda" class="bg-black section text-center">
+    <div class="container">
+        <h2>Apoya mi trabajo</h2>
+        <p>Compra Merch oficial o invítame a un café.</p>
+        <div class="row mt-4">
+            <div class="col-md-4">
+                <img src="https://via.placeholder.com" alt="T-Shirt" class="img-fluid mb-2">
+                <p>Camiseta Oficial - $25</p>
+                <button class="btn btn-sm btn-primary">Comprar</button>
+            </div>
+            <!-- Botón PayPal/Donación -->
+            <div class="col-md-4">
+                <a href="https://paypal.me" class="btn btn-warning mt-5">Donar vía PayPal</a>
+            </div>
+        </div>
+    </div>
+</section>
+
+<footer class="py-4 text-center border-top border-secondary">
+    <p>&copy; 2026 DJ NAME - Todos los derechos reservados.</p>
+    <div class="fs-3">
+        <a href="#" class="text-white mx-2"><i class="fab fa-instagram"></i></a>
+        <a href="#" class="text-white mx-2"><i class="fab fa-spotify"></i></a>
+    </div>
+</footer>
+
+<script src="https://cdn.jsdelivr.net"></script>
+</body>
+</html>
